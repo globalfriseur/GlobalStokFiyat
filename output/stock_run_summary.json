@@ -1,8 +1,8 @@
 {
   "version": 8,
-  "run_started_at": "2026-11-29T17:44:35.551447+00:00",
-  "run_finished_at": "2026-11-29T17:44:51.015995+00:00",
-  "duration_seconds": 15.46,
+  "run_started_at": "2026-11-30T00:02:42.930356+00:00",
+  "run_finished_at": "2026-11-30T00:02:58.082560+00:00",
+  "duration_seconds": 15.15,
   "write_enabled": true,
   "update_purchase_price": false,
   "update_stock": true,
