@@ -6,8 +6,8 @@
   "cycle": 28,
   "completed_cycles": 27,
   "last_completed_cycle_at": "2026-09-16T03:38:05.677519+00:00",
-  "last_run_started_at": "2026-12-04T23:52:04.098386+00:00",
-  "last_run_finished_at": "2026-12-04T23:52:19.507113+00:00",
+  "last_run_started_at": "2026-12-05T07:34:24.223193+00:00",
+  "last_run_finished_at": "2026-12-05T07:34:41.306702+00:00",
   "last_stop_reason": "activeshop_rate_limit",
   "last_processed_count": 0
 }
