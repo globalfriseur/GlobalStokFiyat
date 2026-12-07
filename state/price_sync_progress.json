@@ -1,13 +1,13 @@
 {
   "version": 9,
   "input_hash": "3748f81477e2b936f18026d325fcf2adcdec4f4d8848d998ebd4fa66c4211d75",
-  "next_index": 300,
-  "next_sku": "122762",
+  "next_index": 600,
+  "next_sku": "100108",
   "cycle": 43,
   "completed_cycles": 42,
   "last_completed_cycle_at": "2026-12-06T03:03:51.684747+00:00",
-  "last_run_started_at": "2026-12-06T14:40:47.433289+00:00",
-  "last_run_finished_at": "2026-12-06T15:04:14.177026+00:00",
+  "last_run_started_at": "2026-12-06T23:38:06.915977+00:00",
+  "last_run_finished_at": "2026-12-07T00:02:48.404630+00:00",
   "last_stop_reason": "batch_completed",
   "last_processed_count": 300
 }
