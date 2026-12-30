@@ -1,13 +1,13 @@
 {
   "version": 9,
   "input_hash": "3748f81477e2b936f18026d325fcf2adcdec4f4d8848d998ebd4fa66c4211d75",
-  "next_index": 3511,
-  "next_sku": "155344",
-  "cycle": 47,
-  "completed_cycles": 46,
-  "last_completed_cycle_at": "2026-12-26T01:58:24.372587+00:00",
-  "last_run_started_at": "2026-12-29T22:50:04.505078+00:00",
-  "last_run_finished_at": "2026-12-30T00:30:06.001055+00:00",
-  "last_stop_reason": "max_run_time",
-  "last_processed_count": 211
+  "next_index": 0,
+  "next_sku": "105379",
+  "cycle": 48,
+  "completed_cycles": 47,
+  "last_completed_cycle_at": "2026-12-30T08:37:18.420757+00:00",
+  "last_run_started_at": "2026-12-30T08:36:55.777339+00:00",
+  "last_run_finished_at": "2026-12-30T08:37:18.420776+00:00",
+  "last_stop_reason": "cycle_completed",
+  "last_processed_count": 6
 }
